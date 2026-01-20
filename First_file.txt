@@ -3,3 +3,4 @@ first data
 first activities
 
 added new feature
+adding new line
